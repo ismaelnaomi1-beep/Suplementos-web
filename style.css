@@ -1,0 +1,138 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f7f7f7;
+}
+
+header {
+    background: #1e73be;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    margin: 10px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+.hero {
+    padding: 40px;
+    text-align: center;
+    background: #eee;
+}
+
+section {
+    margin: 10px 20px;
+    padding: 10px 20px;
+    background: white;
+    border-radius: 8px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 10px;
+}
+
+form input, form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+}
+
+button {
+    padding: 10px 20px;
+    background: #1e73be;
+    border: none;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #f1f1f1;
+    margin-top: 40px;
+}
+
+.imagenes-inicio {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 40px;
+}
+
+.imagenes-inicio img {
+    width: 300px;
+    height: 180px;
+    object-fit: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+.creatina-pequena {
+    width: 100px;   
+    height: auto;
+}
+
+.imagen-producto {
+    width: 250px;
+    margin: 10px;
+    border-radius: 12px;
+}
+.sobre-grid {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.contenedor-suplementos {
+    position: relative;
+    padding: 20px;
+}
+
+.imagen-derecha {
+    position: absolute;
+    top: -25px;
+    right: 50px;
+    width: 180px; 
+}
+main {
+    max-width: 900px;   
+    margin: 0 auto;     
+    padding: 20px;      
+}
+
+.productos {
+    max-width: 900px;   /* Reduce el ancho para que quede centrado */
+    margin: 0 auto;     /* Centra el contenido */
+    padding: 20px;      /* Espaciado interno */
+}
+
+.productos {
+    max-width: 900px;   /* Reduce el ancho para que quede centrado */
+    margin: 0 auto;     /* Centra el contenido */
+    padding: 20px;      /* Espaciado interno */
+}
+
+.productos article {
+    background: #f7f7f7;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+}
+
+
+
+
